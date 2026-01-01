@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0, viewport-fit=cover" />
+    
+    <!-- iOS PWA Configuration -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="六时书" />
+    
+    <!-- App Icon (Lotus Flower style) -->
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b5cf6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21c-3.5-3.5-6-6.5-6-9.5 0-3.5 2.5-6 6-9 3.5 3 6 5.5 6 9 0 3-2.5 6-6 9Z'/%3E%3Ccircle cx='12' cy='12' r='2' fill='%238b5cf6' fill-opacity='0.2'/%3E%3Crect width='100%25' height='100%25' fill='%23fdfbf7' rx='20'/%3E%3C/svg%3E" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b5cf6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21c-3.5-3.5-6-6.5-6-9.5 0-3.5 2.5-6 6-9 3.5 3 6 5.5 6 9 0 3-2.5 6-6 9Z'/%3E%3Ccircle cx='12' cy='12' r='2' fill='%238b5cf6' fill-opacity='0.2'/%3E%3C/svg%3E" />
+    
+    <!-- Theme Color for Browser Toolbar -->
+    <meta name="theme-color" content="#f5f5f4" />
+
+    <title>六时书 - Six Time Book</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              paper: '#fdfbf7', // Warm paper color
+              ink: '#2c2c2c',
+              highlight: '#e8f4f8',
+              accent: '#d4a373', // Subtle gold/brown
+              seedGreen: '#4ade80',
+              seedRed: '#f87171',
+            },
+            fontFamily: {
+              serif: ['Georgia', 'serif'],
+              sans: ['system-ui', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #f5f5f4;
+        -webkit-font-smoothing: antialiased;
+        /* Safe area handling for iPhone Notch */
+        padding-top: env(safe-area-inset-top);
+        padding-bottom: env(safe-area-inset-bottom);
+      }
+      /* Hide scrollbar for clean mobile look */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
